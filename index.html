@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<head>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+
+  position: relative;
+  background: url(./i/floral-background-hand-drawn-style_52683-60347.jpg);
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+
+
+main {
+  max-width: 1600px;
+  margin: auto;
+  padding: 0 30px;
+  padding-bottom: 5vh;
+
+  container-type: inline-size;
+}
+aside {
+  position: fixed;
+  width: 275px;
+  height: 300px;
+  background: rgb(242 193 157);
+  border-radius: 16px;
+
+  background: rgb(246, 230, 207);
+  box-shadow: 3px 3px 0 0 #c89462;
+  box-shadow: 3px 3px 0 0 #c89462, inset 3px 3px 0 0 #f9f0df;
+
+
+  top: 5vh;
+  width: calc((100cqi + 60px) / 6);
+
+  padding-bottom: 1.5cqi;
+  height: 20cqi;
+}
+section {
+  height: 90vh;
+  background: white;
+  margin: 0 auto;
+  margin-top: 5vh;
+  border-radius: 16px;
+
+  padding-left: 300px;
+  padding-right: 25px;
+
+  padding-top: 10px;
+  font-size: 16px;
+  box-sizing: border-box;
+  background: #f9f0df;
+  box-shadow: 0 0 0 1px #c89462;
+
+  padding-left: calc(((100cqi + 60px) / 6) + 1.5cqi);
+  padding-right: 1.5cqi;
+
+  container-type: inline-size;
+}
+
+
+section h2 {
+  text-align: center;
+  color: #bf9062;
+  font-size: 25px;
+
+  height: 50px;
+  line-height: 50px;
+  margin: 0;
+
+  font-size: 2cqi;
+  height: 3.5cqi;
+  line-height: 3.5cqi;
+}
+section p {
+  color: #c89462;
+  font-weight: bold;
+  line-height: 34px;
+
+  font-size: 1.3cqi;
+/*  font-size: 1.25cqi;*/
+  line-height: 2.7cqi;
+}
+section p span {
+  margin-left: 15px;
+  display: block;
+}
+section p i {
+  font-size: 25px;
+  font-size: 2cqi;
+}
+
+
+
+.section-sld {
+  background: #f6e6cf;
+  width: 100%;
+  height: calc(100% - 100px);
+  border-radius: 16px;
+  display: flex;
+  padding: 0 25px;
+  box-sizing: border-box;
+
+  height: calc(100% - 7cqi);
+}
+.section-sld .elem {
+  flex: 1;
+}
+.section-sld .elem:nth-child(2) {
+  flex: 3;
+  background: #f9f0df;
+  border-radius: 16px;
+  box-sizing: border-box;
+  height: calc(100% - 20px);
+  margin-top: 10px;
+  width: calc(100% - 25px);
+  margin-left: 25px;
+
+  display: grid;
+  grid-template-areas:
+"elem1 elem2" 
+"elem3 .    ";
+  gap: 15px;
+  padding: 15px;
+
+  overflow: auto;
+}
+
+section h3 {
+  color: #bf9062;
+  font-size: 25px;
+  font-size: 2cqi;
+}
+
+
+.section-sld img {
+  width: 100%;
+  height: 100%;
+  border-radius: 16px;
+}
+
+
+#header-logo {
+  display: block;
+  width: calc(100% - 1.5cqi);
+  height: 3cqi;
+  line-height: 3cqi;
+  text-align: center;
+  font-size: 30px;
+  margin: 0 auto;
+    margin-top: 0px;
+  background: #bf9062;
+  color: white;
+  font-weight: bold;
+  border-radius: 16px;
+  margin-top: 10px;
+  font-size: 1.8cqi;
+
+  margin-top: 1cqi;
+}
+.widgets li {
+  color: #bf9062;
+  font-weight: bold;
+  font-size: 0.9cqi;
+  margin-top: 0.7cqi;
+  box-sizing: border-box;
+  padding: 0 1.5cqi;
+}
+</style>
+
+</head>
+<body>
+
+	<main>
+		<aside>
+			<div class='widgets'>
+				<span id='header-logo'>Илья Лисанти</span>
+				<ul>
+					<li><a href='#id1'>2.1 Создать новую организацию, используя общие сведения.</a></li>
+					<li><a href='#id2'>2.2 Внести основные настройки по ней.</a></li>
+					<li><a href='#id3'>2.3 Заполнить «Справочники»</a></li>
+					<li><a href='#id4'>2.4 Отразить все хозяйственные операции данного предприятия.</a></li>
+					<li><a href='#id5'>2.5 Сформировать отчётность за первый квартал.</a></li>
+				</ul>
+			</div>
+		</aside>
+		<article>
+			<section>
+				<h2>Курс 1С:Бухгалтерия 8, редакция 3.0</h2>
+				<div class='section-sld' style='flex-direction: column;'>
+				<p><i>1. Название проекта:</i> Финальная работа курса «1С:Бухгалтерия 8, редакция 3.0»</p>
+				<p><i>2. Цель проекта:</i> Освоить программу «1С:Бухгалтерия 8, редакция 3.0»<br>
+				  <span><a href='#id1'>2.1 Создать новую организацию, используя общие сведения. Раздел «Главное» — «Организации» — «Создать».</a><br>
+				  <a href='#id2'>2.2 Внести основные настройки по ней («Учётная политика», «Настройка налогов и отчётов», «Настройки зарплаты»).</a><br>
+				  <a href='#id3'>2.3 Заполнить «Справочники».</a><br>
+				  <a href='#id4'>2.4 Отразить все хозяйственные операции данного предприятия.</a><br>
+				  <a href='#id5'>2.5 Сформировать отчётность за первый квартал.</a></span></p>
+				</div>
+			</section>
+			<section id='id1'>
+				<h2>2.1 Создать новую организацию, используя общие сведения.</h2>
+				<div class='section-sld'>
+					<div class='elem'>
+						<h3>Что сделать:</h3>
+						<p>1. Создать новую организацию.<br>
+						2. Заполнить основные реквизиты на карточке организации<br>
+						3. Внести адрес<br>
+						4. Указать ответственных лиц<br>
+						5. Заполнить банковский счёт организации<br>
+						6. Проверить/внести данные налогового органа<br>
+						7. Внести регистрационные данные во внебюджетные фонды<br>
+						8. Настроить учётную политику и налоги
+					</div>
+					<div class='elem'>
+						<a href='./img/1/04.png' target="_blank"><img src='./img/1/04.png' style='grid-area: elem1;'></a>
+						<a href='./img/1/05.png' target="_blank"><img src='./img/1/05.png' style='grid-area: elem2;'></a>
+						<a href='./img/1/06.png' target="_blank"><img src='./img/1/06.png' style='grid-area: elem3;'></a>
+					</div>
+				</div>
+			</section>
+			<section id='id2'>
+				<h2>2.2 Внести основные настройки по ней.</h2>
+				<div class='section-sld'>
+					<div class='elem'>
+						<h3>Что сделать:</h3>
+						<p>Шаг 1. Настроить учётную политику: установить способ оценки МПЗ; указать счёт учёта затрат; отметить виды деятельности; установить способ распределения косвенных расходов; настроить учёт расчётов по налогу на прибыль.<br>
+Шаг 2. Настроить налоги и отчёты: установить общую систему налогообложения; проверить ставки налога на прибыль; настроить НДС; установить основной тариф страховых взносов.<br>
+Шаг 3. Установить лимит остатка кассы<br>
+Шаг 4. Настроить зарплату</p>
+					</div>
+					<div class='elem' style='grid-template-areas:"elem1 elem2 elem3" "elem4 elem5 elem6" "elem7 elem8 .";'>
+						<a href='./img/2/03.png' target="_blank"><img src='./img/2/03.png' style='grid-area: elem1;'></a>
+						<a href='./img/2/04.png' target="_blank"><img src='./img/2/04.png' style='grid-area: elem2;'></a>
+						<a href='./img/2/05.png' target="_blank"><img src='./img/2/05.png' style='grid-area: elem3;'></a>
+						<a href='./img/2/06.png' target="_blank"><img src='./img/2/06.png' style='grid-area: elem4;'></a>
+						<a href='./img/2/07.png' target="_blank"><img src='./img/2/07.png' style='grid-area: elem5;'></a>
+						<a href='./img/2/08.png' target="_blank"><img src='./img/2/08.png' style='grid-area: elem6;'></a>
+						<a href='./img/2/09.png' target="_blank"><img src='./img/2/09.png' style='grid-area: elem7;'></a>
+						<a href='./img/2/10.png' target="_blank"><img src='./img/2/10.png' style='grid-area: elem8;'></a>
+					</div>
+				</div>
+			</section>
+			<section id='id3'>
+				<h2>2.3 Заполнить «Справочники»</h2>
+				<div class='section-sld'>
+					<div class='elem'>
+						<h3>Что сделать:</h3>
+						<p>Шаг 1. Настроить учётную политику: установить способ оценки МПЗ; указать счёт учёта затрат; отметить виды деятельности; установить способ распределения косвенных расходов; настроить учёт расчётов по налогу на прибыль.<br>
+Шаг 2. Настроить налоги и отчёты: установить общую систему налогообложения; проверить ставки налога на прибыль; настроить НДС; установить основной тариф страховых взносов.<br>
+Шаг 3. Установить лимит остатка кассы<br>
+Шаг 4. Настроить зарплату</p>
+					</div>
+					<div class='elem' style='grid-template-areas:"elem1 elem2 elem3" "elem4 elem5 elem6" "elem7 elem8 elem9" "elem10 elem11 elem12" "elem13 elem14 elem15";'>
+						<a href='./img/3/01.png' target="_blank"><img src='./img/3/01.png' style='grid-area: elem1;'></a>
+						<a href='./img/3/02.png' target="_blank"><img src='./img/3/02.png' style='grid-area: elem2;'></a>
+						<a href='./img/3/06.png' target="_blank"><img src='./img/3/06.png' style='grid-area: elem3;'></a>
+						<a href='./img/3/07.png' target="_blank"><img src='./img/3/07.png' style='grid-area: elem4;'></a>
+						<a href='./img/3/08.png' target="_blank"><img src='./img/3/08.png' style='grid-area: elem5;'></a>
+						<a href='./img/3/09.png' target="_blank"><img src='./img/3/09.png' style='grid-area: elem6;'></a>
+						<a href='./img/3/10.png' target="_blank"><img src='./img/3/10.png' style='grid-area: elem7;'></a>
+						<a href='./img/3/11.png' target="_blank"><img src='./img/3/11.png' style='grid-area: elem8;'></a>
+						<a href='./img/3/12.png' target="_blank"><img src='./img/3/12.png' style='grid-area: elem9;'></a>
+						<a href='./img/3/14.png' target="_blank"><img src='./img/3/14.png' style='grid-area: elem10;'></a>
+						<a href='./img/3/15.png' target="_blank"><img src='./img/3/15.png' style='grid-area: elem11;'></a>
+						<a href='./img/3/17.png' target="_blank"><img src='./img/3/17.png' style='grid-area: elem12;'></a>
+						<a href='./img/3/28.png' target="_blank"><img src='./img/3/28.png' style='grid-area: elem13;'></a>
+						<a href='./img/3/30.png' target="_blank"><img src='./img/3/30.png' style='grid-area: elem14;'></a>
+						<a href='./img/3/31.png' target="_blank"><img src='./img/3/31.png' style='grid-area: elem15;'></a>
+					</div>
+				</div>
+			</section>
+			<section id='id4'>
+				<h2>2.4 Отразить все хозяйственные операции данного предприятия.</h2>
+				<div class='section-sld'>
+					<div class='elem'>
+						<h3>Что сделать:</h3>
+						<p>1. Отразить розничную продажу за наличный расчёт: лампу настольную 1 шт. и зеркало 1 шт. по розничным ценам.<br>
+2. Выписать счёт №1 АО «Патриот»: на 10 шкафов по цене 30 000 рублей; на 10 столов по цене 12 000 рублей.<br>
+3. Отразить поступление оплаты по счёту №1 на расчётный счёт и выписать счёт-фактуру на аванс.<br>
+4. Оформить поступление материалов от поставщика ООО «Леспоставка»: ламинированная ДСП — 32 листа по 2 812,50 рубля; фанера — 20 листов по 1 500 рублей; общая сумма — 120 000 рублей.</p>
+					</div>
+					<div class='elem' style='grid-template-areas:"elem1 elem2 elem3" "elem4 elem5 elem6" "elem7 elem8 .";'>
+						<a href='./img/4/01.png' target="_blank"><img src='./img/4/01.png' style='grid-area: elem1;'></a>
+						<a href='./img/4/02.png' target="_blank"><img src='./img/4/02.png' style='grid-area: elem2;'></a>
+						<a href='./img/4/05.png' target="_blank"><img src='./img/4/05.png' style='grid-area: elem3;'></a>
+						<a href='./img/4/06.png' target="_blank"><img src='./img/4/06.png' style='grid-area: elem4;'></a>
+						<a href='./img/4/07.png' target="_blank"><img src='./img/4/07.png' style='grid-area: elem5;'></a>
+						<a href='./img/4/09.png' target="_blank"><img src='./img/4/09.png' style='grid-area: elem6;'></a>
+						<a href='./img/4/11.png' target="_blank"><img src='./img/4/11.png' style='grid-area: elem7;'></a>
+						<a href='./img/4/31.png' target="_blank"><img src='./img/4/31.png' style='grid-area: elem8;'></a>
+					</div>
+				</div>
+			</section>
+			<section id='id5'>
+				<h2>2.5 Сформировать отчётность за первый квартал.</h2>
+				<div class='section-sld'>
+					<div class='elem'>
+						<h3>Что сделать:</h3>
+						<p>Сформировать «Бухгалтерскую отчётность упрощённую» за первый квартал.</p>
+					</div>
+					<div class='elem' style='grid-template-areas:"elem1 elem2" "elem3 elem4"; grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);grid-template-rows: minmax(0, auto) minmax(0, auto);'>
+						<a href='./img/5/11.png' target="_blank"><img src='./img/5/11.png' style='grid-area: elem1;'></a>
+						<a href='./img/5/12.png' target="_blank"><img src='./img/5/12.png' style='grid-area: elem2;'></a>
+						<a href='./img/5/13.png' target="_blank"><img src='./img/5/13.png' style='grid-area: elem3;'></a>
+						<a href='./img/5/14.png' target="_blank"><img src='./img/5/14.png' style='grid-area: elem4;'></a>
+					</div>
+				</div>
+			</section>
+		</article>
+	</main>
+
+</body>
+</html>
